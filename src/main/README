@@ -1,0 +1,19 @@
+README for StreamingplatformProjekt:
+
+Funktionalitet:
+
+Søg efter bruger
+- Indtast email i søgefeltet
+- Klik på søg
+- Systemet finder brugeren og viser han/huns favorit film, der bliver også vise hvilken bruger der vises film fra
+
+Vis alle film
+- Klik på vis alle film
+- Alle film i databasen vises, de kan ikke fjernes eller tilføjes hvormindre en bruger er valgt!
+
+Tilføj favoritter
+- Vælg en bruger ved at søge efter mail
+- Vælg enten en film fra brugeren favoritter og fjerne / eller vis alle film og vælg derefter en ny favorit til brugeren
+- Den valgte films tilføjes herefter ved klik på "tilføj film" eller "fjern film"
+
+HAVE FUN! :)

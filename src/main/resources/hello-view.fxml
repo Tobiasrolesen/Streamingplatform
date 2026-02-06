@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ui.MainController">
+   <children>
+      <AnchorPane prefHeight="400.0" prefWidth="600.0">
+         <children>
+            <TableView fx:id="onMoviesView" layoutY="157.0" prefHeight="246.0" prefWidth="600.0">
+              <columns>
+                <TableColumn fx:id="goId" prefWidth="51.20001220703125" text="ID" />
+                <TableColumn fx:id="goTitle" prefWidth="232.79998779296875" text="Title" />
+                  <TableColumn fx:id="goScore" prefWidth="88.0" text="Score" />
+                  <TableColumn fx:id="goRelease_date" prefWidth="228.800048828125" text="Release_date" />
+              </columns>
+            </TableView>
+            <TextField fx:id="searchField" layoutX="18.0" layoutY="56.0" prefHeight="26.0" prefWidth="118.0" />
+            <Text layoutX="40.0" layoutY="38.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Søg efter mail" />
+            <Button fx:id="searchEmail" layoutX="21.0" layoutY="89.0" mnemonicParsing="false" onAction="#onSearch" prefHeight="26.0" prefWidth="110.0" text="Søg" />
+            <Button fx:id="addFavourite" layoutX="309.0" layoutY="19.0" mnemonicParsing="false" onAction="#addFavourite" prefHeight="46.0" prefWidth="91.0" text="Tilføj favorit" />
+            <Button fx:id="removeFavourite" layoutX="451.0" layoutY="19.0" mnemonicParsing="false" onAction="#removeFavourite" prefHeight="46.0" prefWidth="91.0" text="Fjern favorit" />
+            <Button fx:id="refreshButton" layoutX="152.0" layoutY="25.0" mnemonicParsing="false" onAction="#onRefresh" prefHeight="114.0" prefWidth="104.0" text="Vis alle film" />
+            <Label fx:id="statusLabel" layoutX="282.0" layoutY="77.0" prefHeight="76.0" prefWidth="294.0" />
+         </children>
+      </AnchorPane>
+   </children>
+</VBox>
