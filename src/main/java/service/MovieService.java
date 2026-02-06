@@ -12,7 +12,7 @@ public class MovieService {
         this.repo = repo;
     }
 
-    public List<Movies> findAll(){
+    public List<Movies> findAll() {
         return repo.findAll();
     }
 
@@ -20,15 +20,15 @@ public class MovieService {
         return repo.searchByEmail(text);
     }
 
-    public int findUserIdByEmail(String email){
+    public int findUserIdByEmail(String email) {
         return repo.findUserIdByEmail(email);
     }
 
-    public void addFavourites(int userId, Movies movie){
+    public void addFavourites(int userId, Movies movie) {
         int rows = repo.addFavourite(userId, movie.getId());
     }
 
-    public boolean removeFavourites(int userId, Movies movie){
+    public boolean removeFavourites(int userId, Movies movie) {
         return repo.removeFavourite(userId, movie.getId()) > 0;
     }
 }
